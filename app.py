@@ -12,12 +12,7 @@ st.set_page_config(
 )
 
 # Replace these with the exact alphabetical folder names from your 'train' directory
-CLASS_NAMES = [
-    "Class 0",
-    "Class 1",
-    "Class 2",
-    "Class 3",
-]
+CLASS_NAMES = ["CNV", "DME", "DRUSEN", "NORMAL"]
 
 @st.cache_resource
 def load_model():
